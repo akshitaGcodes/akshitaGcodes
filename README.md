@@ -24,7 +24,7 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 
 - 🔨 **Building:** AirHop and CrimAI
 - 📖 **Learning:** computer vision with YOLO, and control loops
-- ☕ **Fuel:** coffee (level: low)
+- ☕ **Fuel:** coffee (level: always high)
 
 <br clear="right" />
 
