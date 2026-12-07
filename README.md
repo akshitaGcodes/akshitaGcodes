@@ -22,7 +22,7 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 
 **Right now**
 
-- 🔨 **Building:** AirHop and CrimAI
+- 🔨 **ing:** AirHop and CrimAI
 - 📖 **Learning:** computer vision with YOLO, and control loops
 - ☕ **Fuel:** coffee (level: always high)
 
@@ -125,5 +125,5 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 </p>
 
 <p align="center">
-  <img src="./assets/garden.svg" width="100%" alt="Build with intent. Keep iterating." />
+  <img src="./assets/garden.svg" width="100%" alt="Build it. Break it. Better it." />
 </p>
