@@ -38,14 +38,13 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 | :--- | :--- | :--- |
 | 🐇 **[Air Hop](https://github.com/akshitaGcodes/Airhop.git)** | `bash` `c` `file-transfer` | Share files from your Linux terminal to your phone with a QR code. C HTTP server + Bash CLI with PIN protection and SHA-256 verification. |
 | 🔍 **[Crimson Trace](https://github.com/akshitaGcodes/Crimson-Trace-The-Forensic-Engine-)** | `MySQL` `Python` `Streamlit` | Digital forensics case-management engine: normalized 24-table schema, stored procedures, audit triggers, hash verification and an interactive dashboard. |
+| 🚔 **[Municipal Pothole Ops v2](https://github.com/akshitaGcodes/Municipal_Pothole_Ops_v2.git)** |`Python` `opencv` `yolov8` `deep-learnign` | YOLOv8n-powered aerial pothole detection and tracking with GSD size estimation, severity rating, and automated municipal reporting. |
 | 🛒 **[Dukaan Dost](https://github.com/akshitaGcodes/DukaanDost)** | `Python` `LLM APIs` `Wispr Flow` | Voice-first kirana store assistant with multi-lingual support, *udhaar* ledger workflows and a zero-key local fallback mode. |
 | 🎬 **[Pixel Cinema](https://github.com/akshitaGcodes/PixelCinema )** | `C++` `OOP` | A BookMyShow-style CLI app. Console tickets, no popcorn. |
 | 🚗 **[Gesture Controlled Car](https://github.com/akshitaGcodes/Gesture-Controlled-Car- )** | `ESP32` `MPU6050` | A DIY robotics project that uses hand gestures to steer a car in real time. |
+| 🚁 **[Drone Build](https://lnkd.in/p/dwZFje6u)** | `SpeedyBee FC` | A drone  built around a SpeedyBee flight controller. No repo yet. |
 | 🔌 **[Cyber Bread Board](https://github.com/akshitaGcodes/CYBER-BREADBOARD)** | `Tinkercad` | A collection of simple mini-projects and circuit simulations built and tested in Autodesk Tinkercad. |
 | 🧾 **[GST Management System](https://github.com/akshitaGcodes/Simple-Inventory-Billing-GST-Management-System)** | `C` | A dynamic C-based inventory management and automated billing system with a multi-role console UI and live low-stock tracking. |
-| 🚁 **[Drone Build](https://lnkd.in/p/dwZFje6u)** | `SpeedyBee FC` | A drone  built around a SpeedyBee flight controller. No repo yet. |
-
-
 
 ### 🔧 In Progress
 
