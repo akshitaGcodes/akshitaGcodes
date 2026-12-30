@@ -22,9 +22,9 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 
 **Right now**
 
-- 🔨 **ing:** AirHop and CrimAI
-- 📖 **Learning:** computer vision with YOLO, and control loops
-- ☕ **Fuel:** coffee (level: always high)
+- **Building:** CrimAI
+- **Learning:** computer vision with YOLO, and control loops
+- **Fuel:** coffee (level: always high)
 
 <br clear="right" />
 
@@ -36,6 +36,7 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
+| 🐇 **[Air Hop](https://github.com/akshitaGcodes/Airhop.git)** | `bash` `c` `file-transfer` | Share files from your Linux terminal to your phone with a QR code. C HTTP server + Bash CLI with PIN protection and SHA-256 verification. |
 | 🔍 **[Crimson Trace](https://github.com/akshitaGcodes/Crimson-Trace-The-Forensic-Engine-)** | `MySQL` `Python` `Streamlit` | Digital forensics case-management engine: normalized 24-table schema, stored procedures, audit triggers, hash verification and an interactive dashboard. |
 | 🛒 **[Dukaan Dost](https://github.com/akshitaGcodes/DukaanDost)** | `Python` `LLM APIs` `Wispr Flow` | Voice-first kirana store assistant with multi-lingual support, *udhaar* ledger workflows and a zero-key local fallback mode. |
 | 🎬 **[Pixel Cinema](https://github.com/akshitaGcodes/PixelCinema )** | `C++` `OOP` | A BookMyShow-style CLI app. Console tickets, no popcorn. |
@@ -44,11 +45,12 @@ Still learning, still building. If you want to collaborate or swap ideas, say hi
 | 🧾 **[GST Management System](https://github.com/akshitaGcodes/Simple-Inventory-Billing-GST-Management-System)** | `C` | A dynamic C-based inventory management and automated billing system with a multi-role console UI and live low-stock tracking. |
 | 🚁 **[Drone Build](https://lnkd.in/p/dwZFje6u)** | `SpeedyBee FC` | A drone  built around a SpeedyBee flight controller. No repo yet. |
 
+
+
 ### 🔧 In Progress
 
 - ⚙️ **Robotics & Hardware Builds** `C++` `Arduino` `CAD`: control-loop tuning, embedded prototypes, CAD reviews and custom 3D-printed parts.
 - 🧠 **CrimAI : The-Machine** `Python` `Streamlit` `pandas`: visual analytics dashboard exploring multi-year Indian crime data across cities and districts. *To be revealed soon.*
-- 📲 **AirHop**: an AirDrop-style file sharing app, currently in the lab.
 
 ### 🔜 Coming Soon
 
